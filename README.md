@@ -4,7 +4,7 @@
 
 Taskora is a full-stack TypeScript application for organizing team work in workspaces. It provides workspace and project management, Kanban boards, task dependencies, subtasks, labels, attachments, calendar and timeline views, saved task views, team workload, and workspace analytics.
 
-This README is the main entry point for developers and reviewers. A more detailed, plain-text architecture and maintenance reference is available in [`TASKORA_PROJECT_OVERVIEW.txt`](./TASKORA_PROJECT_OVERVIEW.txt).
+This README is the main entry point for developers and reviewers.
 
 > **Project status:** the repository contains substantial implemented functionality, but it should not be treated as production-hardened solely because the build passes. Dependency installation, database migrations, deployment configuration, and several security items still require attention. See [Known limitations](#known-limitations) and [Security](#security).
 
@@ -178,7 +178,6 @@ The browser uses relative API URLs through `src/lib/api.ts`; it does not require
 ├── .env.example                      # Environment template
 ├── .gitignore                        # Ignore rules for local environment/build files
 ├── README.md                         # This developer guide
-├── TASKORA_PROJECT_OVERVIEW.txt      # Extended project and maintenance reference
 │
 ├── src/
 │   ├── main.tsx                      # Browser entry point
@@ -669,7 +668,7 @@ Do not open a public issue containing exploit details or live credentials. Since
 5. Add tests with every security-sensitive route and every schema/migration change.
 6. Keep database migrations explicit and review cascade behavior before deleting parent records.
 7. Do not describe optional, placeholder, or unverified integrations as live features.
-8. Update `README.md` and `TASKORA_PROJECT_OVERVIEW.txt` when architecture, environment variables, deployment, or security behavior changes.
+8. Update `README.md` when architecture, environment variables, deployment, or security behavior changes.
 9. Do not commit generated `dist/`, `node_modules/`, logs, local `.env` files, or secrets.
 
 Suggested pull-request checklist:
@@ -688,7 +687,6 @@ Suggested pull-request checklist:
 ## Documentation and licensing
 
 - Main developer guide: `README.md`
-- Extended project overview: [`TASKORA_PROJECT_OVERVIEW.txt`](./TASKORA_PROJECT_OVERVIEW.txt)
 - Environment template: `.env.example`
 - Database schema: `src/db/schema.ts`
 - API composition root: `server.ts`
